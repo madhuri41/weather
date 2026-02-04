@@ -6,5 +6,6 @@ data= requests.get(f"https://api.openweathermap.org/data/2.5/weather?q={City}&ap
 responseData = data.json()
 print(responseData)
 print()
-print(f"{city}has temperature of =>", responseData["main"]["temp"],"k")
-print(f"{city}has humidity of =>", responseData["main"]["humidity"],"%")
+print(f"{City}has temperature of =>", responseData["main"]["temp"],"k")
+
+print(f"{City}has humidity of =>", responseData["main"]["humidity"],"%")
